@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in Tablion doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! **This page is public:** never paste passwords, connection details
+        (hosts, user names) or data you wouldn't show anyone. For anything private, use
+        **Help → Send Feedback** in Tablion or write to support@tablion.app.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: "I opened a folder of Parquet files, sorted by fare_amount, and the window froze for a minute."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: If you know. Steps on the sample data (Help → Open Sample Data) are perfect.
+      placeholder: |
+        1. …
+        2. …
+  - type: dropdown
+    id: where
+    attributes:
+      label: What were you using?
+      multiple: true
+      options:
+        - PostgreSQL
+        - MySQL or MariaDB
+        - SQLite
+        - DuckDB
+        - Data files (CSV, Parquet, JSON, Excel)
+        - AI tools (Claude Code, Codex…)
+        - Something else
+  - type: textarea
+    id: version
+    attributes:
+      label: Version
+      description: Tablion → About Tablion → Copy, then paste here (the version, macOS and Mac model, nothing else).
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshot (optional)
+      description: Drag a picture here. Check first that it shows nothing private.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before posting
+      options:
+        - label: This report has no passwords, connection details or private data.
+          required: true

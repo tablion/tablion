@@ -1,0 +1,26 @@
+name: Suggestion
+description: Something Tablion could do, or do better.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Search the existing suggestions first: a 👍 on one helps decide what comes first.
+        **This page is public:** never paste passwords, connection details or private data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like Tablion to do?
+      placeholder: "Open Parquet files from an S3 bucket, like files on my Mac."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help you with?
+      description: The work you're doing when you miss it. This helps more than a solution.
+      placeholder: "Our data lake is on S3; today I download each file first."
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? (optional)

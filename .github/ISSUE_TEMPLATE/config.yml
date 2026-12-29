@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something private, or a question
+    url: https://tablion.app/docs/#trouble
+    about: "Common problems are answered in the docs. Anything private (your data, a connection, a licence): Help → Send Feedback in Tablion, or support@tablion.app. Issues here are public."
